@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: binance_schema
+    schema: binance_schema
+    tables:
+      - name: raw_binance_tickers
+      - name: raw_binance_klines
+      - name: raw_binance_trades

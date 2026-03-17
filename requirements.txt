@@ -1,0 +1,4 @@
+Python: 3.8+
+PostgreSQL: 13+
+dbt: 1.5+
+Libraries: requests, psycopg2, python-dotenv, pandas 
