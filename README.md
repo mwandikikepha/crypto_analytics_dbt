@@ -174,7 +174,7 @@ Grafana connects directly to PostgreSQL and queries the mart tables.
 ![Live Prices](grafana_visuals/ss1.png)
 
 
-### Live Prices Table
+### Total Value Table
 ![BTC Candlestick](grafana_visuals/ss2.png)
 
 ### Market Dominance by Volume
@@ -184,7 +184,7 @@ Grafana connects directly to PostgreSQL and queries the mart tables.
 ![Top Gainers and Losers](grafana_visuals/ss4.png)
 
 
-### Live Prices Table
+### Live Prices 
 ![Price vs Rolling Average](grafana_visuals/ss5.png)
 
 ---
