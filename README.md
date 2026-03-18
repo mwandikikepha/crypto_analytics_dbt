@@ -170,19 +170,21 @@ Runs every 10 minutes — ingests fresh data then immediately runs `dbt run` to 
 
 Grafana connects directly to PostgreSQL and queries the mart tables.
 
-### Live Prices Table
+### BTC Candlestick Chart
 ![Live Prices](grafana_visuals/ss1.png)
 
-### BTC Candlestick Chart
+
+### Live Prices Table
 ![BTC Candlestick](grafana_visuals/ss2.png)
 
 ### Market Dominance by Volume
 ![Market Dominance](grafana_visuals/ss3.png)
 
-### Top Gainers and Losers
+### Price vs Rolling Average
 ![Top Gainers and Losers](grafana_visuals/ss4.png)
 
-### Price vs Rolling Average
+
+### Live Prices Table
 ![Price vs Rolling Average](grafana_visuals/ss5.png)
 
 ---
